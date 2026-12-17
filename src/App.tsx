@@ -254,14 +254,14 @@ function App() {
         <section className="hero" style={{ borderBottom: '1px solid var(--line)', paddingTop: '64px' }}>
           <div className="wrap hero-inner">
             <div>
-              <p className="eyebrow-note">Fresh Graduate Sistem Informasi</p>
+              <p className="eyebrow-note">Data & Fullstack Developer</p>
 
               <h1 id="heroHeadline">
-                Mengolah data menjadi insight, mengembangkan model untuk solusi berbasis data.
+             Mengubah data menjadi insight dan ide menjadi solusi digital.
               </h1>
 
               <p className="lead" id="heroLead">
-                Lulusan Sistem Informasi dengan pengalaman di bidang Data Science, Data Analytics, dan Machine Learning. Berfokus pada pengolahan dan analisis data, pengembangan model prediktif, serta visualisasi data untuk menghasilkan insight yang mendukung pengambilan keputusan.
+              Lulusan Sistem Informasi Universitas Andalas dengan pengalaman dalam Data Analytics, Data Science, Machine Learning, dan Fullstack Web Development. Memiliki kemampuan dalam mengolah dan menganalisis data, mengembangkan model prediktif, membangun aplikasi web, serta mengintegrasikan API dan database untuk menghasilkan solusi digital yang fungsional dan berbasis data.
               </p>
 
               <div className="cta-row">
